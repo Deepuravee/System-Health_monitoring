@@ -24,3 +24,7 @@ Before running the script, ensure you have:
 A Linux environment (Ubuntu, CentOS, etc.)
 Basic shell utilities (top, df, free, ps)
 Bash shell (/bin/bash)
+
+
+<img width="1920" height="1080" alt="Task 02 b 01" src="https://github.com/user-attachments/assets/829714d8-63d3-4763-814c-bf72fe050322" />
+<img width="1920" height="1080" alt="Task 02 b 02" src="https://github.com/user-attachments/assets/2aac0e40-3516-4054-a788-374ff77ffc66" />
